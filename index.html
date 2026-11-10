@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HomeReader</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="HomeReader — читалка FB2, EPUB, PDF и TXT для смартфонов Huawei на HarmonyOS NEXT. Без регистрации и слежки: книги хранятся только на телефоне.">
+<meta name="description" content="HomeReader — читалка FB2, EPUB, MOBI, PDF и других форматов для смартфонов Huawei на HarmonyOS NEXT. Без регистрации и слежки: книги хранятся только на телефоне.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="HomeReader — читалка для HarmonyOS">
-<meta property="og:description" content="FB2, EPUB, PDF и TXT на смартфонах Huawei. Серии с проверкой новых томов, ИИ со своим ключом, без регистрации.">
+<meta property="og:description" content="FB2, EPUB, MOBI, PDF и другие форматы на смартфонах Huawei. Чтение вслух, серии с проверкой новых томов, ИИ со своим ключом, без регистрации.">
 <meta property="og:image" content="https://theth1ngcoder.github.io/HomeReader-site/img/og.png">
 <meta property="og:url" content="https://theth1ngcoder.github.io/HomeReader-site/">
 <link rel="icon" type="image/png" href="img/icon-64.png">
@@ -137,7 +137,7 @@ section { padding-block: clamp(40px, 7vw, 80px); }
 .shots figure { margin: 0; display: grid; gap: 10px; }
 
 /* Features */
-.features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 48px); list-style: none; margin: 0; padding: 0; }
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 48px); list-style: none; margin: 0; padding: 0; }
 .features li { display: grid; gap: 8px; align-content: start; padding-block: 22px; border-top: 1px solid var(--line); min-width: 0; }
 .features h3 { font-family: var(--font-body); font-size: var(--step-1); font-weight: 600; }
 .features h3 .spark { color: var(--accent); }
@@ -201,7 +201,7 @@ footer .mail { user-select: all; }
           <a href="privacy-policy.html"><span lang="ru">Политика конфиденциальности</span><span lang="en">Privacy policy</span></a>
         </div>
         <ul class="formats" aria-label="Formats">
-          <li>FB2</li><li>FB2.ZIP</li><li>EPUB</li><li>PDF</li><li>TXT</li><li>ZIP</li><li>RAR</li>
+          <li>FB2</li><li>EPUB</li><li>MOBI</li><li>AZW3</li><li>DOCX</li><li>RTF</li><li>PDF</li><li>TXT</li><li>HTML</li><li>ZIP</li><li>RAR</li>
         </ul>
       </div>
       <div class="phone">
@@ -241,6 +241,11 @@ footer .mail { user-select: all; }
         <h2><span lang="ru">Что умеет</span><span lang="en">What it does</span></h2>
       </div>
       <ul class="features">
+        <li>
+          <h3><span lang="ru">Чтение вслух</span><span lang="en">Read aloud</span></h3>
+          <p lang="ru">Русские книги читают голоса Александр и Зинаида — без интернета, с ударениями и буквой «ё». Английские — системный голос. Скорость, таймер сна и чтение с выключенным экраном.</p>
+          <p lang="en">English books use the system voice; Russian ones the offline Alexandr and Zinaida voices, with stress marks. Speed, a sleep timer, and it keeps reading with the screen off.</p>
+        </li>
         <li>
           <h3><span lang="ru">Серии</span><span lang="en">Series</span></h3>
           <p lang="ru">Книги одной серии собираются вместе. «Проверить серии» сверяет их с открытыми каталогами и показывает вышедшие тома, которых у вас ещё нет.</p>
