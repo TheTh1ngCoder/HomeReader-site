@@ -7,12 +7,8 @@
 <style>
   body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; color: #1a1a1a; line-height: 1.55; background: #faf9f7; }
   h1 { font-size: 1.6em; margin-bottom: 0.2em; }
-  h2 { font-size: 1.15em; margin-top: 1.8em; }
+  h2 { font-size: 1.15em; margin-top: 1.6em; }
   .updated { color: #6b6b6b; }
-  .short { background: #f3e9ce; border-left: 4px solid #c8632a; padding: 12px 16px; border-radius: 6px; }
-  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 0.95em; }
-  th, td { border: 1px solid #e6e3df; padding: 6px 8px; text-align: left; vertical-align: top; }
-  th { background: #f0eeeb; }
   hr { border: none; border-top: 2px solid #e6e3df; margin: 48px 0; }
   a { color: #a54d1c; }
 </style>
@@ -20,153 +16,56 @@
 <body>
 
 <h1>Privacy Policy — HomeReader</h1>
-<p class="updated">Last updated: November 22, 2026 · <a href="#ru">Русская версия ниже</a></p>
+<p class="updated">Updated: November 26, 2026 · <a href="#ru">Русская версия</a></p>
+<p>HomeReader is an e-book reader by Th1ng (<a href="mailto:th1ng.app@mail.ru">th1ng.app@mail.ru</a>).</p>
 
-<h2>1. Introduction</h2>
-<p>HomeReader (“the App”) is an e-book reader for HarmonyOS developed by Th1ng. This policy explains what happens to your data.</p>
-<p class="short"><b>In short:</b> no account, no analytics, no ad SDKs. Your books and everything you do with them stay on your device. The App goes online only when <b>you</b> use a feature that needs it — checking your series in public book catalogs, or the AI assistant with your own provider key — and sends only what that feature needs.</p>
+<h2>On your device</h2>
+<p>Your books, notes, settings, reading stats and your AI provider key (in the system's secure storage). They are deleted with the app.</p>
 
-<h2>2. Data we do not collect</h2>
+<h2>What goes online</h2>
+<p>Only when you use a feature that needs it:</p>
 <ul>
-  <li>No account, name, email or phone number.</li>
-  <li>No device identifiers, location, contacts or files outside the App.</li>
-  <li>No usage analytics, telemetry, crash reports or advertising data.</li>
-  <li>The App sends no data to the developer or to the developer’s servers; it goes online only for the two features in section 4.</li>
+  <li>Series check: authors and series names go to public book catalogs (FantLab, Wikidata, Open Library).</li>
+  <li>AI assistant: the needed book text and your question go to the AI provider you chose, with your key.</li>
+  <li>Write to the developer: your message reaches the developer in Telegram.</li>
+  <li>Links, including ad links to bookstores, open in your browser; updates are checked through AppGallery.</li>
 </ul>
+<p>What you send is covered by those services' own terms.</p>
 
-<h2>3. Data stored on your device</h2>
-<table>
-  <tr><th>Data</th><th>Purpose</th></tr>
-  <tr><td>Books you import (copies of the files) and their covers</td><td>Your library</td></tr>
-  <tr><td>Reading position, bookmarks, quotes, highlights and notes</td><td>Continue reading, your notes</td></tr>
-  <tr><td>Settings (theme, language, text layout), shelves, read marks</td><td>Remember your preferences</td></tr>
-  <tr><td>Reading statistics (time read)</td><td>Statistics in your Profile</td></tr>
-  <tr><td>Results of the last series check</td><td>Show them without asking the catalogs again</td></tr>
-  <tr><td>AI provider address, model and API key — the key in the system secure storage (Asset Store)</td><td>Let the AI assistant call your provider</td></tr>
-</table>
-<p>All of it stays on the device. Delete books and notes in the App, or remove everything by uninstalling it.</p>
+<h2>What there isn't</h2>
+<p>No account, analytics, ad SDKs or device data collection. Permissions: internet, vibration, background work (reading aloud).</p>
 
-<h2>4. When the App uses the internet</h2>
-<p><b>Series check (Discover → “Check series”, “Add series”).</b> Only when you tap these, the App sends <b>author names and series names</b> from your library to public book catalogs to learn which volumes exist:</p>
-<ul>
-  <li>FantLab — api.fantlab.ru (Russia)</li>
-  <li>Wikidata — query.wikidata.org (Wikimedia Foundation, USA)</li>
-  <li>Open Library — openlibrary.org (Internet Archive, USA)</li>
-</ul>
-<p>The requests carry the App name, its version and the developer’s contact address (as these services ask), and no information about you. Their own privacy policies apply to what they log.</p>
-<p><b>AI assistant (summary, recap, characters, questions, translation).</b> Only when you start an AI action, the App sends the needed <b>text from the book</b> (a selected passage or excerpts up to your reading position, or the whole book for a summary) and <b>your question</b> straight to the AI provider <b>you</b> chose and authorised with your own API key — for example Z.ai (api.z.ai), OpenRouter (USA), Groq (USA), Google Gemini (USA) or any OpenAI-compatible address you enter. That provider’s terms and privacy policy apply to this data. HomeReader does not receive, store or forward it anywhere else. Without a key the AI features stay off.</p>
-<p><b>Links.</b> Links you tap (data sources, an AI provider’s key page, “Search the web”) open in your browser.</p>
-<p><b>Purchase links.</b> With LitRes (the default in the Russian interface): in Discover, a volume you don’t have may show a bag icon. It opens a sheet marked “Реклама” (advertising) with the advertiser (LITRES LLC), the ad token and a “Go to LitRes” button; only that button opens LitRes in your browser with a search for the volume’s author and title. The link carries the partner labels of the AdvCake partner network (ADV-CAKE LLC) so that LitRes can credit a purchase you make there; LitRes and AdvCake count it in your browser (cookies, 30 days) under their own privacy policies. The App itself sends nothing for this and learns nothing about your purchases. With Rakuten Kobo (the default in the English interface; Discover’s “Search on: LitRes · Kobo” row picks the shop) the sheet says “Ad · Rakuten Kobo” and has a “Go to Kobo” button, which opens a Kobo search for the volume in your browser through a Rakuten Advertising affiliate link (click.linksynergy.com), so that Kobo can credit a purchase you make there; Rakuten and Kobo count it in your browser (cookies, 14 days) under their own privacy policies. The App sends nothing for this either.</p>
-<p><b>Updates.</b> Profile → About → “Check for updates”, and once a day when the App opens unless “Check automatically” is off, the App asks the AppGallery service on your phone (Huawei) whether a newer version exists. AppGallery answers, and if there is one it shows its own dialog; downloading and installing happen only if you tap “Update”. HomeReader sends nothing of its own for this.</p>
-<p><b>Read aloud.</b> Russian books are read by voices built into the App, offline. English books too: the Kokoro voices and the English text rules are built into the App, nothing is downloaded or sent.</p>
+<h2 id="rights">Your rights</h2>
+<p>Messages to the developer are used only to reply. Everything else stays on your device.</p>
 
-<h2>5. Permissions</h2>
-<ul>
-  <li><b>Internet</b> — only for the series check and the AI assistant above.</li>
-  <li><b>Vibration</b> — short haptic feedback.</li>
-  <li><b>Background running</b> — so that read aloud keeps playing with the screen off; it stops when you stop playback.</li>
-</ul>
-<p>No camera, microphone, location or contacts access.</p>
-
-<h2>6. Third-party services</h2>
-<p>The App includes no analytics, advertising or crash-reporting SDKs. Purchase links lead to LitRes (LITRES LLC) through the AdvCake partner network (ADV-CAKE LLC) and to Rakuten Kobo through Rakuten Advertising, whichever shop is chosen — see section 4.</p>
-
-<h2>7. Open-source components</h2>
-<table>
-  <tr><th>Component</th><th>Licence</th></tr>
-  <tr><td>JSZip (@ohos/jszip)</td><td>MIT</td></tr>
-  <tr><td>@ohos/node-polyfill</td><td>Apache 2.0</td></tr>
-  <tr><td>Literata, OpenDyslexic fonts</td><td>SIL Open Font License 1.1</td></tr>
-  <tr><td>TeX hyphenation patterns (F. M. Liang, D. E. Knuth)</td><td>hyphen.tex notice</td></tr>
-</table>
-<p>Full texts: in the App, Profile → About → Licence texts.</p>
-
-<h2>8. Children</h2>
-<p>The App collects no personal data from anyone, children included.</p>
-
-<h2 id="rights">9. Your rights</h2>
-<p>The developer holds no data about you, so there is nothing to request, correct or delete on our side: everything is on your device and under your control. For what you sent to a catalog or an AI provider, contact that service. Questions: <a href="mailto:th1ng.app@mail.ru">th1ng.app@mail.ru</a>.</p>
-
-<h2>10. Legal basis</h2>
-<p>The App is designed so that the developer does not process personal data (GDPR; Russian Federal Law No. 152-FZ “On Personal Data”). Catalog and AI requests go directly from your device to the services listed in section 4, some of them outside Russia, only when you start them.</p>
-
-<h2>11. Changes</h2>
-<p>Updates are posted on this page with a new date.</p>
-
-<h2>12. Contact</h2>
-<p>Th1ng — <a href="mailto:th1ng.app@mail.ru">th1ng.app@mail.ru</a></p>
+<p>Changes are published on this page with a new date.</p>
 
 <hr>
 
 <h1 id="ru">Политика конфиденциальности — HomeReader</h1>
-<p class="updated">Обновлено: 22 ноября 2026</p>
+<p class="updated">Обновлено: 26 ноября 2026</p>
+<p>HomeReader — читалка книг, разработчик — Th1ng (<a href="mailto:th1ng.app@mail.ru">th1ng.app@mail.ru</a>).</p>
 
-<h2>1. Введение</h2>
-<p>HomeReader («Приложение») — читалка электронных книг для HarmonyOS, разработчик — Th1ng. Здесь описано, что происходит с вашими данными.</p>
-<p class="short"><b>Коротко:</b> без регистрации, без аналитики, без рекламных SDK. Ваши книги и всё, что вы с ними делаете, остаются на устройстве. Приложение выходит в интернет, только когда <b>вы сами</b> пользуетесь функцией, которой это нужно, — проверкой серий в открытых каталогах книг или ИИ-помощником с вашим собственным ключом, — и отправляет только то, что нужно этой функции.</p>
+<h2>На устройстве</h2>
+<p>Книги, заметки, настройки, статистика чтения и ключ ИИ-провайдера (в защищённом хранилище системы). Удаляются вместе с приложением.</p>
 
-<h2>2. Что мы не собираем</h2>
+<h2>Что уходит в интернет</h2>
+<p>Только когда вы сами пользуетесь функцией:</p>
 <ul>
-  <li>Учётную запись, имя, почту, номер телефона.</li>
-  <li>Идентификаторы устройства, местоположение, контакты, файлы вне Приложения.</li>
-  <li>Аналитику, телеметрию, отчёты о сбоях, рекламные данные.</li>
-  <li>Приложение не отправляет данные ни разработчику, ни на его серверы; в интернет оно выходит только для двух функций из раздела 4.</li>
+  <li>Проверка серий: авторы и названия серий — в открытые каталоги книг (FantLab, Wikidata, Open Library).</li>
+  <li>ИИ-помощник: нужный текст книги и ваш вопрос — выбранному вами ИИ-провайдеру по вашему ключу.</li>
+  <li>«Написать разработчику»: ваше сообщение приходит разработчику в Telegram.</li>
+  <li>Ссылки, в том числе рекламные ссылки на книжные магазины, открываются в браузере; обновления проверяются через AppGallery.</li>
 </ul>
+<p>На отправленное распространяются правила этих сервисов.</p>
 
-<h2>3. Что хранится на устройстве</h2>
-<table>
-  <tr><th>Данные</th><th>Зачем</th></tr>
-  <tr><td>Импортированные книги (копии файлов) и их обложки</td><td>Ваша библиотека</td></tr>
-  <tr><td>Место чтения, закладки, цитаты, выделения и заметки</td><td>Продолжить чтение, ваши записи</td></tr>
-  <tr><td>Настройки (тема, язык, вид текста), полки, отметки о прочтении</td><td>Запомнить ваш выбор</td></tr>
-  <tr><td>Статистика чтения (время)</td><td>Статистика в Профиле</td></tr>
-  <tr><td>Результаты последней проверки серий</td><td>Показать их, не обращаясь к каталогам заново</td></tr>
-  <tr><td>Адрес ИИ-провайдера, модель и API-ключ — ключ в защищённом системном хранилище (Asset Store)</td><td>Чтобы ИИ-помощник мог обратиться к вашему провайдеру</td></tr>
-</table>
-<p>Всё это остаётся на устройстве. Книги и заметки удаляются в Приложении, всё сразу — удалением Приложения.</p>
+<h2>Чего нет</h2>
+<p>Регистрации, аналитики, рекламных SDK и сбора данных об устройстве. Разрешения: интернет, вибрация, работа в фоне (чтение вслух).</p>
 
-<h2>4. Когда Приложение выходит в интернет</h2>
-<p><b>Проверка серий («Обзор» → «Проверить серии», «Добавить серию»).</b> Только по вашему нажатию Приложение отправляет <b>имена авторов и названия серий</b> из вашей библиотеки в открытые каталоги книг, чтобы узнать, какие тома вышли:</p>
-<ul>
-  <li>FantLab — api.fantlab.ru (Россия)</li>
-  <li>Wikidata — query.wikidata.org (Фонд Викимедиа, США)</li>
-  <li>Open Library — openlibrary.org (Internet Archive, США)</li>
-</ul>
-<p>В запросах — название Приложения, его версия и контакт разработчика (этого просят сами сервисы); никаких сведений о вас. На то, что они записывают у себя, распространяются их собственные политики.</p>
-<p><b>ИИ-помощник (пересказ, «напомни, что было», действующие лица, вопросы, перевод).</b> Только когда вы запускаете действие ИИ, Приложение отправляет нужный <b>текст книги</b> (выделенный фрагмент, отрывки до текущего места или всю книгу для пересказа) и <b>ваш вопрос</b> напрямую тому ИИ-провайдеру, которого <b>вы</b> выбрали и к которому подключились своим API-ключом, — например Z.ai (api.z.ai), OpenRouter (США), Groq (США), Google Gemini (США) или любой OpenAI-совместимый адрес, который вы укажете. К этим данным применяются условия и политика этого провайдера. HomeReader их не получает, не хранит и никуда больше не передаёт. Без ключа функции ИИ выключены.</p>
-<p><b>Ссылки.</b> Ссылки, по которым вы нажимаете (источники данных, страница ключа провайдера, «Искать в интернете»), открываются в браузере.</p>
-<p><b>Ссылки на покупку.</b> С ЛитРес (по умолчанию в русском интерфейсе): в «Обзоре» у тома, которого у вас нет, может быть значок-сумка. Он открывает окно с пометкой «Реклама», рекламодателем (ООО «ЛИТРЕС»), идентификатором рекламы и кнопкой «Перейти на ЛитРес»; только эта кнопка открывает в браузере поиск ЛитРеса по автору и названию тома. В ссылке — партнёрские метки сети AdvCake (ООО «АДВ-КЕЙК»), чтобы ЛитРес засчитал покупку, если вы её сделаете; учёт ведут ЛитРес и AdvCake в вашем браузере (cookie, 30 дней) по своим политикам конфиденциальности. Само Приложение для этого ничего не отправляет и о ваших покупках ничего не узнаёт. С Rakuten Kobo (по умолчанию в английском интерфейсе; магазин выбирается в «Обзоре», строка «Искать на: ЛитРес · Kobo») в окне — пометка «Ad · Rakuten Kobo» и кнопка «Перейти на Kobo», которая открывает в браузере поиск Kobo по тому через партнёрскую ссылку Rakuten Advertising (click.linksynergy.com), чтобы Kobo засчитал покупку; учёт ведут Rakuten и Kobo в вашем браузере (cookie, 14 дней) по своим политикам. Приложение и здесь ничего не отправляет.</p>
-<p><b>Обновления.</b> По кнопке Профиль → О программе → «Проверить обновления», а также раз в день при открытии, если не выключено «Проверять автоматически», Приложение спрашивает службу AppGallery на вашем телефоне (Huawei), вышла ли новая версия. Отвечает AppGallery и, если версия есть, показывает своё окно; скачивание и установка — только после нажатия «Обновить». Своих данных HomeReader для этого не отправляет.</p>
-<p><b>Чтение вслух.</b> Русские книги читают голоса, встроенные в Приложение, без интернета. Английские тоже: голоса Kokoro и правила английского текста встроены в Приложение, ничего не загружается и не отправляется.</p>
+<h2 id="prava">Ваши права</h2>
+<p>Сообщения разработчику используются только для ответа. Всё остальное — на вашем устройстве.</p>
 
-<h2>5. Разрешения</h2>
-<ul>
-  <li><b>Интернет</b> — только для проверки серий и ИИ-помощника выше.</li>
-  <li><b>Вибрация</b> — короткий тактильный отклик.</li>
-  <li><b>Работа в фоне</b> — чтобы чтение вслух продолжалось с выключенным экраном; заканчивается, когда вы останавливаете чтение.</li>
-</ul>
-<p>Доступа к камере, микрофону, местоположению и контактам нет.</p>
-
-<h2>6. Сторонние сервисы</h2>
-<p>В Приложении нет SDK аналитики, рекламы и отчётов о сбоях. Ссылки на покупку ведут на ЛитРес (ООО «ЛИТРЕС») через партнёрскую сеть AdvCake (ООО «АДВ-КЕЙК») и на Rakuten Kobo через Rakuten Advertising, смотря какой магазин выбран, — см. раздел 4.</p>
-
-<h2>7. Открытое ПО</h2>
-<p>JSZip (MIT), @ohos/node-polyfill (Apache 2.0), шрифты Literata и OpenDyslexic (SIL OFL 1.1), шаблоны переносов TeX (Ф. М. Лианг, Д. Э. Кнут). Полные тексты: в Приложении, Профиль → О программе → Тексты лицензий.</p>
-
-<h2>8. Дети</h2>
-<p>Приложение не собирает персональные данные ни у кого, в том числе у детей.</p>
-
-<h2 id="rights-ru">9. Ваши права</h2>
-<p>У разработчика нет данных о вас, поэтому запрашивать, исправлять или удалять с нашей стороны нечего: всё хранится на вашем устройстве и под вашим контролем. По данным, отправленным в каталог или ИИ-провайдеру, обращайтесь в соответствующий сервис. Вопросы: <a href="mailto:th1ng.app@mail.ru">th1ng.app@mail.ru</a>.</p>
-
-<h2>10. Правовые основания</h2>
-<p>Приложение устроено так, что разработчик не обрабатывает персональные данные (GDPR; Федеральный закон № 152-ФЗ «О персональных данных»). Запросы к каталогам и ИИ-провайдерам идут напрямую с вашего устройства к сервисам из раздела 4, часть из них — за пределы России, и только когда вы их запускаете.</p>
-
-<h2>11. Изменения</h2>
-<p>Обновления публикуются на этой странице с новой датой.</p>
-
-<h2>12. Контакты</h2>
-<p>Th1ng — <a href="mailto:th1ng.app@mail.ru">th1ng.app@mail.ru</a></p>
+<p>Изменения публикуются на этой странице с новой датой.</p>
 
 </body>
 </html>
